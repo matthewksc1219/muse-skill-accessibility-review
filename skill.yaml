@@ -1,0 +1,5 @@
+name: accessibility_review
+title: 無障礙審核 Accessibility Review
+description: 按 WCAG 2.2 AA 審核網頁、Web App 同設計稿嘅無障礙，適用於學習 App、公共資訊網站、長者模式同所有程式交付前驗收。
+category: Design
+include_in_prompt: true
